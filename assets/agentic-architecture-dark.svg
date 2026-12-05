@@ -1,0 +1,107 @@
+<svg viewBox="0 0 680 486" width="680" height="486" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 500; stroke: none; }
+    .t-l1 { font-size: 14.5px; font-weight: 600; fill: #e2e8f0; }
+    .t-l2 { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-style: italic; fill: #e2e8f0; }
+    .t-l4 { font-size: 12px; fill: #94a3b8; font-weight: 400; }
+    .t-l4-dark { font-size: 12px; fill: #e2e8f0; font-weight: 500; }
+    .zone-outer { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .zone-inner { fill: #1c2128; stroke: #444c56; stroke-width: 1; }
+    .node-step, .edge-pill { fill: #21262d; stroke: none; }
+    .node-store { fill: #0d1117; stroke: #444c56; stroke-width: 1; }
+    .node-focal { fill: #0c2d48; stroke: #38bdf8; stroke-width: 1.3; }
+    .edge-arrow, .caret { fill: none; stroke: #cbd5e1; stroke-width: 1.3; stroke-linecap: round; }
+    .edge-arrow { stroke-dasharray: 0 4; marker-end: url(#caret-dark); }
+  </style>
+  <defs>
+    <marker id="caret-dark" viewBox="0 0 10 10" refX="7.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto">
+      <path class="caret" d="M 3 1.2 L 7.5 5 L 3 8.8" fill="none" stroke-linejoin="round" />
+    </marker>
+  </defs>
+
+  <!-- Top Control Plane -->
+  <rect class="node-step" x="16" y="24" width="128" height="48" rx="16" />
+  <rect class="node-focal" x="190" y="18" width="296" height="60" rx="30" />
+  <rect class="node-store" x="532" y="24" width="132" height="48" rx="16" />
+
+  <!-- Domain Harnesses -->
+  <rect class="zone-inner" x="16" y="148" width="196" height="144" rx="16" />
+  <rect class="node-store" x="28" y="184" width="172" height="42" rx="14" />
+  <rect class="node-store" x="28" y="236" width="172" height="42" rx="14" />
+
+  <rect class="zone-inner" x="242" y="148" width="196" height="144" rx="16" />
+  <rect class="node-store" x="254" y="184" width="172" height="42" rx="14" />
+  <rect class="node-store" x="254" y="236" width="172" height="42" rx="14" />
+
+  <rect class="zone-inner" x="468" y="148" width="196" height="144" rx="16" />
+  <rect class="node-store" x="480" y="184" width="172" height="42" rx="14" />
+  <rect class="node-store" x="480" y="236" width="172" height="42" rx="14" />
+
+  <!-- Unified Bus & Shared State -->
+  <rect class="node-step" x="16" y="344" width="648" height="36" rx="14" />
+  <rect class="zone-outer" x="16" y="404" width="648" height="66" rx="18" />
+  <rect class="node-store" x="30" y="430" width="186" height="28" rx="14" />
+  <rect class="node-store" x="246" y="430" width="188" height="28" rx="14" />
+  <rect class="node-store" x="464" y="430" width="186" height="28" rx="14" />
+
+  <!-- Top Horizontal Arrows -->
+  <line class="edge-arrow" x1="152" y1="48" x2="182" y2="48" />
+  <line class="edge-arrow" x1="494" y1="40" x2="524" y2="40" />
+  <line class="edge-arrow" x1="524" y1="56" x2="494" y2="56" />
+
+  <!-- Controller <-> Harnesses Arrows -->
+  <path class="edge-arrow" d="M 232 86 L 232 90 Q 232 104 218 104 L 116 104 Q 102 104 102 118 L 102 140" />
+  <path class="edge-arrow" d="M 126 140 L 126 130 Q 126 116 140 116 L 242 116 Q 256 116 256 102 L 256 86" />
+
+  <line class="edge-arrow" x1="326" y1="86" x2="326" y2="140" />
+  <line class="edge-arrow" x1="354" y1="140" x2="354" y2="86" />
+
+  <path class="edge-arrow" d="M 444 86 L 444 90 Q 444 104 458 104 L 560 104 Q 574 104 574 118 L 574 140" />
+  <path class="edge-arrow" d="M 550 140 L 550 130 Q 550 116 536 116 L 434 116 Q 420 116 420 102 L 420 86" />
+
+  <rect class="edge-pill" x="268" y="102" width="144" height="20" rx="10" />
+
+  <!-- Harnesses <-> Bus Arrows -->
+  <line class="edge-arrow" x1="100" y1="300" x2="100" y2="336" />
+  <line class="edge-arrow" x1="128" y1="336" x2="128" y2="300" />
+
+  <line class="edge-arrow" x1="326" y1="300" x2="326" y2="336" />
+  <line class="edge-arrow" x1="354" y1="336" x2="354" y2="300" />
+
+  <line class="edge-arrow" x1="552" y1="300" x2="552" y2="336" />
+  <line class="edge-arrow" x1="580" y1="336" x2="580" y2="300" />
+
+  <!-- Bus <-> Shared State Arrows -->
+  <line class="edge-arrow" x1="326" y1="384" x2="326" y2="399" />
+  <line class="edge-arrow" x1="354" y1="399" x2="354" y2="384" />
+
+  <!-- Labels -->
+  <text class="t-l4-dark" x="80" y="40" text-anchor="middle" dominant-baseline="central">Trigger / Queue</text>
+  <text class="t-l4" x="80" y="57" text-anchor="middle" dominant-baseline="central">定时 · 监听 · 指令</text>
+
+  <text class="t-l1" x="338" y="38" text-anchor="middle" dominant-baseline="central">Platform Controller</text>
+  <text class="t-l4" style="fill: #bae6fd;" x="338" y="58" text-anchor="middle" dominant-baseline="central">控制流：派单 · 审批 · 熔断 · 调度</text>
+
+  <text class="t-l4-dark" x="598" y="40" text-anchor="middle" dominant-baseline="central">Multi-Surface UI</text>
+  <text class="t-l4" x="598" y="57" text-anchor="middle" dominant-baseline="central">TUI · GUI · Web</text>
+
+  <text class="t-l2" x="340" y="112" text-anchor="middle" dominant-baseline="central">control / tool gate</text>
+
+  <text class="t-l4-dark" x="114" y="166" text-anchor="middle" dominant-baseline="central">Harness 1 · Code &amp; Build</text>
+  <text class="t-l4-dark" x="114" y="205" text-anchor="middle" dominant-baseline="central">Model（规划与编码）</text>
+  <text class="t-l4" x="114" y="257" text-anchor="middle" dominant-baseline="central">Repo / LSP / Sandbox MCP</text>
+
+  <text class="t-l4-dark" x="340" y="166" text-anchor="middle" dominant-baseline="central">Harness 2 · Web &amp; OS</text>
+  <text class="t-l4-dark" x="340" y="205" text-anchor="middle" dominant-baseline="central">Model（交互与执行）</text>
+  <text class="t-l4" x="340" y="257" text-anchor="middle" dominant-baseline="central">Browser CDP / CUA MCP</text>
+
+  <text class="t-l4-dark" x="566" y="166" text-anchor="middle" dominant-baseline="central">Harness N · Cyber &amp; Domain</text>
+  <text class="t-l4-dark" x="566" y="205" text-anchor="middle" dominant-baseline="central">Model（垂直领域自治）</text>
+  <text class="t-l4" x="566" y="257" text-anchor="middle" dominant-baseline="central">RedTeam / 垂直能力 MCP</text>
+
+  <text class="t-l4-dark" x="340" y="362" text-anchor="middle" dominant-baseline="central">Unified MCP &amp; Guardrail Bus（插件钩子 · 权限门 · 上下文路由 · 审计）</text>
+  <text class="t-l4" x="32" y="418" text-anchor="start" dominant-baseline="central">Shared State &amp; Memory（共享黑板 / 跨会话记忆 / 工件状态）</text>
+  <text class="t-l4-dark" x="123" y="444" text-anchor="middle" dominant-baseline="central">结构化知识与图谱</text>
+  <text class="t-l4-dark" x="340" y="444" text-anchor="middle" dominant-baseline="central">跨会话记忆与产物</text>
+  <text class="t-l4-dark" x="557" y="444" text-anchor="middle" dominant-baseline="central">执行轨迹与审计链</text>
+</svg>

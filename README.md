@@ -49,17 +49,25 @@
 
 ## 关于我 / About
 
-做漏洞挖掘和红队相关工作，最近一半时间在搞 **AI + 安全**，一半在 **Java / 红队工具**。
+实战安全研究出身，日常做漏洞挖掘与红队/蓝军工程。
 
-会写平台和 CLI，也会抠 JVM 堆、内存痕迹、内存马这类偏底层的东西。有用的会尽量开源；笔记和实验多在仓库与本地整理，[主页](https://p0lar1ght.github.io) 更新不多，当个导航用就行。
+业余重心在构建 **Dock Harness** —— 在亲手 **building** 的过程中学习和理解前沿的 Agent 设计理念与 **Agentic Platform** 架构，希望做出一个足够灵活、可控、面向通用场景（Everything）的智能体底座，让不同领域的能力都能在清晰的控制流与约束下协同运转。
 
-I work on vulnerability research and red teaming — lately about half **AI + security**, half **Java / red team tooling**.
+Offensive security & vulnerability research background, working daily on vulnerability discovery and red/blue team engineering.
 
-I build platforms and CLIs, and dig into lower-level stuff like JVM heaps, in-memory artifacts, and memory webshells. Useful work gets open-sourced when I can; notes live mostly in repos and local archives. The [homepage](https://p0lar1ght.github.io) is sparse — more of a hub than a blog.
+In my spare time I'm building **Dock Harness** — learning by building to internalize frontier agent design and **Agentic Platform** architecture, aiming for a flexible, controllable runtime built for everything, where capabilities across domains compose under clear control flow and guardrails.
 
 ## 项目 / Projects
 
 ### Agentic Platform
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/P0lar1ght/P0lar1ght/main/assets/agentic-architecture-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/P0lar1ght/P0lar1ght/main/assets/agentic-architecture-light.svg" />
+    <img src="https://raw.githubusercontent.com/P0lar1ght/P0lar1ght/main/assets/agentic-architecture-dark.svg" width="760" alt="Agentic Platform 通用控制流与多领域协同架构" />
+  </picture>
+</p>
 
 #### Flagship · [Dock](https://github.com/P0lar1ght/dock)
 
