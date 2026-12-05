@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://github.com/P0lar1ght/dock"><img src="https://img.shields.io/badge/Flagship-Dock-0f172a?style=for-the-badge&logo=rust&logoColor=dea584" alt="Flagship: Dock" /></a>
   <a href="#agentic-platform"><img src="https://img.shields.io/badge/Focus-Agentic_Platform-0e7490?style=for-the-badge&logo=probot&logoColor=white" alt="Agentic Platform" /></a>
-  <a href="#红队--red-team-tools"><img src="https://img.shields.io/badge/Security-Red_Team_%26_JVM-f59e0b?style=for-the-badge&logo=openjdk&logoColor=white" alt="Red Team and Java Security" /></a>
-  <a href="https://p0lar1ght.github.io"><img src="https://img.shields.io/badge/Blog-p0lar1ght.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Blog" /></a>
+  <a href="#红队--red-team-tools"><img src="https://img.shields.io/badge/Red_Team-Java_%26_JVM-f59e0b?style=for-the-badge&logo=openjdk&logoColor=white" alt="Red Team and Java Security" /></a>
+  <a href="https://p0lar1ght.github.io"><img src="https://img.shields.io/badge/Blog-P0lar1ght-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Blog" /></a>
 </p>
 <p align="center"><sub>Agentic Platform · AI 安全 · 红队工具 · Java/JVM 攻防 · CPG 代码分析 · CyberGym </sub></p>
 
@@ -100,7 +100,7 @@ curl -fsSL https://raw.githubusercontent.com/P0lar1ght/dock/main/install.sh | sh
 | 项目 / Project | 说明 / Description |
 |---|---|
 | **[Dock](https://github.com/P0lar1ght/dock)** | 通用本地 Agentic Platform：Rust + Cordis 插件树内核，同一套运行时驱动 TUI / Tauri 桌面端 / 浏览器伴侣 SDK，内置 MCP Apps、CDP 浏览器、CUA 与记忆 |
-| **[Argus](https://github.com/TokEat/argus)** | 分布式攻击面管理与漏洞巡航平台，带 AI Copilot 辅助运营（gRPC Agents + Nuclei v3 / GoPoc + 任务编排 · [官网](https://github.com/P0lar1ght/argus-home)） |
+| **[Argus](https://github.com/TokEat/argus)** | 分布式攻击面管理与漏洞巡航平台（[官网](https://github.com/P0lar1ght/argus-home) · gRPC Agents + Nuclei v3 / GoPoc + AI Copilot） |
 
 ### 红队 / Red Team Tools
 
