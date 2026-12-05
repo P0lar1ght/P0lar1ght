@@ -79,8 +79,8 @@ In my spare time I'm building **Dock Harness** — learning by building to inter
   <img src="https://img.shields.io/badge/License-Apache_2.0-f59e0b?style=flat-square" alt="Apache 2.0" />
 </p>
 
-> **通用的本地 Agentic Platform —— 终端、桌面、浏览器同源。**  
-> 基于 Rust 与 [Cordis](https://github.com/cordiverse/cordis) 插件树内核构建：同一套本地运行时与 `$DOCK_HOME` 会话，同时驱动全屏终端 **TUI**、桌面 **GUI（Tauri 2 + React）** 与一行 `<script>` 注入网页的浏览器端（`dock-embed.js`）。
+> **上述架构的本地运行时实现 —— 面向通用场景（Everything）的 Dock Harness。**  
+> 基于 Rust 与 [Cordis](https://github.com/cordiverse/cordis) 插件树构建：通过**声明式配置（预设 YAML / 规约 / 技能 / 工作流）与可插拔插件**即可轻松装配出任意领域的专用 Agent；同时将控制面约束（Waterfall 钩子 / 权限门）、多端 Surfaces（TUI / Tauri GUI / Web SDK）、MCP 工具总线、系统沙箱与跨会话记忆收拢进同一套本地运行时，为各领域能力提供灵活可控的执行底座。
 
 | 核心支柱 / Pillar | 架构能力 / Capabilities |
 |---|---|
@@ -107,7 +107,7 @@ curl -fsSL https://raw.githubusercontent.com/P0lar1ght/dock/main/install.sh | sh
 
 | 项目 / Project | 说明 / Description |
 |---|---|
-| **[Dock](https://github.com/P0lar1ght/dock)** | 通用本地 Agentic Platform：Rust + Cordis 插件树内核，同一套运行时驱动 TUI / Tauri 桌面端 / 浏览器伴侣 SDK，内置 MCP Apps、CDP 浏览器、CUA 与记忆 |
+| **[Dock](https://github.com/P0lar1ght/dock)** | 通用场景（Everything）的 **Dock Harness 与本地运行时底座**：基于 Rust + Cordis 插件树与声明式配置体系，可轻松装配出任意领域的专用 Agent；统一提供控制流约束、沙箱隔离、多端同源接入（TUI / GUI / Web）及可插拔 MCP / 浏览器 / CUA / 记忆能力 |
 | **[Argus](https://github.com/TokEat/argus)** | 分布式攻击面管理与漏洞巡航平台（gRPC Agents + Nuclei v3 / GoPoc + AI Copilot） |
 
 ### 红队 / Red Team Tools
