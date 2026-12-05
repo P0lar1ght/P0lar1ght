@@ -1,10 +1,12 @@
-<svg viewBox="0 0 680 486" width="680" height="486" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 720 590" width="720" height="590" xmlns="http://www.w3.org/2000/svg">
   <style>
-    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 500; stroke: none; }
-    .t-l1 { font-size: 14.5px; font-weight: 600; fill: #e2e8f0; }
-    .t-l2 { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-style: italic; fill: #e2e8f0; }
-    .t-l4 { font-size: 12px; fill: #94a3b8; font-weight: 400; }
-    .t-l4-dark { font-size: 12px; fill: #e2e8f0; font-weight: 500; }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; stroke: none; }
+    .t-group { font-size: 11.5px; font-weight: 600; fill: #94a3b8; }
+    .t-title { font-size: 14px; font-weight: 600; fill: #e2e8f0; }
+    .t-card { font-size: 12px; font-weight: 600; fill: #e2e8f0; }
+    .t-sub { font-size: 11px; font-weight: 400; fill: #94a3b8; }
+    .t-focal-sub { font-size: 11.5px; font-weight: 400; fill: #bae6fd; }
+    .t-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-style: italic; fill: #e2e8f0; }
     .zone-outer { fill: #161b22; stroke: #30363d; stroke-width: 1; }
     .zone-inner { fill: #1c2128; stroke: #444c56; stroke-width: 1; }
     .node-step, .edge-pill { fill: #21262d; stroke: none; }
@@ -19,89 +21,118 @@
     </marker>
   </defs>
 
-  <!-- Top Control Plane -->
-  <rect class="node-step" x="16" y="24" width="128" height="48" rx="16" />
-  <rect class="node-focal" x="190" y="18" width="296" height="60" rx="30" />
-  <rect class="node-store" x="532" y="24" width="132" height="48" rx="16" />
+  <!-- Row 1: Orchestration | Control Plane | Surfaces -->
+  <rect class="zone-outer" x="16" y="14" width="178" height="92" rx="16" />
+  <text class="t-group" x="105" y="30" text-anchor="middle" dominant-baseline="central">Orchestration（触发与编排）</text>
+  <rect class="node-store" x="26" y="44" width="158" height="50" rx="14" />
+  <text class="t-card" x="105" y="61" text-anchor="middle" dominant-baseline="central">Trigger / Queue</text>
+  <text class="t-sub" x="105" y="79" text-anchor="middle" dominant-baseline="central">定时 · 监听 · 工作流调度</text>
 
-  <!-- Domain Harnesses -->
-  <rect class="zone-inner" x="16" y="148" width="196" height="144" rx="16" />
-  <rect class="node-store" x="28" y="184" width="172" height="42" rx="14" />
-  <rect class="node-store" x="28" y="236" width="172" height="42" rx="14" />
+  <rect class="zone-outer" x="214" y="10" width="292" height="100" rx="18" />
+  <text class="t-group" x="360" y="25" text-anchor="middle" dominant-baseline="central">Control Plane（核心控制面）</text>
+  <rect class="node-focal" x="224" y="38" width="272" height="60" rx="30" />
+  <text class="t-title" x="360" y="59" text-anchor="middle" dominant-baseline="central">Platform Controller</text>
+  <text class="t-focal-sub" x="360" y="78" text-anchor="middle" dominant-baseline="central">派单 · 审批 · 熔断 · Hook 约束</text>
 
-  <rect class="zone-inner" x="242" y="148" width="196" height="144" rx="16" />
-  <rect class="node-store" x="254" y="184" width="172" height="42" rx="14" />
-  <rect class="node-store" x="254" y="236" width="172" height="42" rx="14" />
+  <rect class="zone-outer" x="526" y="14" width="178" height="92" rx="16" />
+  <text class="t-group" x="615" y="30" text-anchor="middle" dominant-baseline="central">Surfaces（多端交互入口）</text>
+  <rect class="node-store" x="536" y="44" width="158" height="50" rx="14" />
+  <text class="t-card" x="615" y="61" text-anchor="middle" dominant-baseline="central">TUI · GUI · Web SDK</text>
+  <text class="t-sub" x="615" y="79" text-anchor="middle" dominant-baseline="central">终端 / 桌面 / 宿主页接入</text>
 
-  <rect class="zone-inner" x="468" y="148" width="196" height="144" rx="16" />
-  <rect class="node-store" x="480" y="184" width="172" height="42" rx="14" />
-  <rect class="node-store" x="480" y="236" width="172" height="42" rx="14" />
+  <!-- Horizontal arrows between top groups -->
+  <line class="edge-arrow" x1="196" y1="62" x2="212" y2="62" />
+  <line class="edge-arrow" x1="508" y1="54" x2="524" y2="54" />
+  <line class="edge-arrow" x1="524" y1="70" x2="508" y2="70" />
 
-  <!-- Unified Bus & Shared State -->
-  <rect class="node-step" x="16" y="344" width="648" height="36" rx="14" />
-  <rect class="zone-outer" x="16" y="404" width="648" height="66" rx="18" />
-  <rect class="node-store" x="30" y="430" width="186" height="28" rx="14" />
-  <rect class="node-store" x="246" y="430" width="188" height="28" rx="14" />
-  <rect class="node-store" x="464" y="430" width="186" height="28" rx="14" />
+  <!-- Control Plane <-> Harnesses arrows -->
+  <path class="edge-arrow" d="M 248 112 L 248 118 Q 248 130 236 130 L 146 130 Q 134 130 134 142 L 134 154" />
+  <path class="edge-arrow" d="M 156 154 L 156 146 Q 156 138 168 138 L 260 138 Q 272 138 272 126 L 272 112" />
 
-  <!-- Top Horizontal Arrows -->
-  <line class="edge-arrow" x1="152" y1="48" x2="182" y2="48" />
-  <line class="edge-arrow" x1="494" y1="40" x2="524" y2="40" />
-  <line class="edge-arrow" x1="524" y1="56" x2="494" y2="56" />
+  <line class="edge-arrow" x1="348" y1="112" x2="348" y2="154" />
+  <line class="edge-arrow" x1="372" y1="154" x2="372" y2="112" />
 
-  <!-- Controller <-> Harnesses Arrows -->
-  <path class="edge-arrow" d="M 232 86 L 232 90 Q 232 104 218 104 L 116 104 Q 102 104 102 118 L 102 140" />
-  <path class="edge-arrow" d="M 126 140 L 126 130 Q 126 116 140 116 L 242 116 Q 256 116 256 102 L 256 86" />
+  <path class="edge-arrow" d="M 472 112 L 472 118 Q 472 130 484 130 L 574 130 Q 586 130 586 142 L 586 154" />
+  <path class="edge-arrow" d="M 564 154 L 564 146 Q 564 138 552 138 L 460 138 Q 448 138 448 126 L 448 112" />
 
-  <line class="edge-arrow" x1="326" y1="86" x2="326" y2="140" />
-  <line class="edge-arrow" x1="354" y1="140" x2="354" y2="86" />
+  <rect class="edge-pill" x="282" y="124" width="156" height="20" rx="10" />
+  <text class="t-mono" x="360" y="134" text-anchor="middle" dominant-baseline="central">control / tool gate</text>
 
-  <path class="edge-arrow" d="M 444 86 L 444 90 Q 444 104 458 104 L 560 104 Q 574 104 574 118 L 574 140" />
-  <path class="edge-arrow" d="M 550 140 L 550 130 Q 550 116 536 116 L 434 116 Q 420 116 420 102 L 420 86" />
+  <!-- Row 3: Harnesses (Domain Execution Layer) -->
+  <rect class="zone-outer" x="16" y="158" width="688" height="162" rx="18" />
+  <text class="t-group" x="30" y="176" text-anchor="start" dominant-baseline="central">Harnesses（可插拔领域执行单元 · 独立上下文与专业工具集）</text>
 
-  <rect class="edge-pill" x="268" y="102" width="144" height="20" rx="10" />
+  <!-- Harness 1 -->
+  <rect class="zone-inner" x="28" y="192" width="210" height="116" rx="14" />
+  <text class="t-card" x="133" y="210" text-anchor="middle" dominant-baseline="central">Harness 1 · Code &amp; Build</text>
+  <rect class="node-store" x="38" y="224" width="190" height="34" rx="12" />
+  <text class="t-sub" x="133" y="241" text-anchor="middle" dominant-baseline="central">Model（代码规划与生成）</text>
+  <rect class="node-store" x="38" y="264" width="190" height="34" rx="12" />
+  <text class="t-sub" x="133" y="281" text-anchor="middle" dominant-baseline="central">Repo / LSP / Sandbox</text>
 
-  <!-- Harnesses <-> Bus Arrows -->
-  <line class="edge-arrow" x1="100" y1="300" x2="100" y2="336" />
-  <line class="edge-arrow" x1="128" y1="336" x2="128" y2="300" />
+  <!-- Harness 2 -->
+  <rect class="zone-inner" x="255" y="192" width="210" height="116" rx="14" />
+  <text class="t-card" x="360" y="210" text-anchor="middle" dominant-baseline="central">Harness 2 · Web &amp; OS</text>
+  <rect class="node-store" x="265" y="224" width="190" height="34" rx="12" />
+  <text class="t-sub" x="360" y="241" text-anchor="middle" dominant-baseline="central">Model（界面交互与操作）</text>
+  <rect class="node-store" x="265" y="264" width="190" height="34" rx="12" />
+  <text class="t-sub" x="360" y="281" text-anchor="middle" dominant-baseline="central">CDP Browser / 桌面 CUA</text>
 
-  <line class="edge-arrow" x1="326" y1="300" x2="326" y2="336" />
-  <line class="edge-arrow" x1="354" y1="336" x2="354" y2="300" />
+  <!-- Harness N -->
+  <rect class="zone-inner" x="482" y="192" width="210" height="116" rx="14" />
+  <text class="t-card" x="587" y="210" text-anchor="middle" dominant-baseline="central">Harness N · Cyber &amp; Domain</text>
+  <rect class="node-store" x="492" y="224" width="190" height="34" rx="12" />
+  <text class="t-sub" x="587" y="241" text-anchor="middle" dominant-baseline="central">Model（垂直领域自治）</text>
+  <rect class="node-store" x="492" y="264" width="190" height="34" rx="12" />
+  <text class="t-sub" x="587" y="281" text-anchor="middle" dominant-baseline="central">RedTeam / 自定义分支能力</text>
 
-  <line class="edge-arrow" x1="552" y1="300" x2="552" y2="336" />
-  <line class="edge-arrow" x1="580" y1="336" x2="580" y2="300" />
+  <!-- Arrows: Harnesses <-> Bus -->
+  <line class="edge-arrow" x1="122" y1="322" x2="122" y2="344" />
+  <line class="edge-arrow" x1="146" y1="344" x2="146" y2="322" />
+  <line class="edge-arrow" x1="348" y1="322" x2="348" y2="344" />
+  <line class="edge-arrow" x1="372" y1="344" x2="372" y2="322" />
+  <line class="edge-arrow" x1="574" y1="322" x2="574" y2="344" />
+  <line class="edge-arrow" x1="598" y1="344" x2="598" y2="322" />
 
-  <!-- Bus <-> Shared State Arrows -->
-  <line class="edge-arrow" x1="326" y1="384" x2="326" y2="399" />
-  <line class="edge-arrow" x1="354" y1="399" x2="354" y2="384" />
+  <!-- Row 4: Guardrail & Tool Bus -->
+  <rect class="node-step" x="16" y="348" width="688" height="34" rx="14" />
+  <text class="t-card" x="360" y="365" text-anchor="middle" dominant-baseline="central">Guardrail &amp; Protocol Bus（插件钩子 · 权限门 · 上下文路由 · 审计）</text>
 
-  <!-- Labels -->
-  <text class="t-l4-dark" x="80" y="40" text-anchor="middle" dominant-baseline="central">Trigger / Queue</text>
-  <text class="t-l4" x="80" y="57" text-anchor="middle" dominant-baseline="central">定时 · 监听 · 指令</text>
+  <!-- Arrows: Bus <-> Integrations & State -->
+  <line class="edge-arrow" x1="220" y1="384" x2="220" y2="404" />
+  <line class="edge-arrow" x1="244" y1="404" x2="244" y2="384" />
+  <line class="edge-arrow" x1="476" y1="384" x2="476" y2="404" />
+  <line class="edge-arrow" x1="500" y1="404" x2="500" y2="384" />
 
-  <text class="t-l1" x="338" y="38" text-anchor="middle" dominant-baseline="central">Platform Controller</text>
-  <text class="t-l4" style="fill: #bae6fd;" x="338" y="58" text-anchor="middle" dominant-baseline="central">控制流：派单 · 审批 · 熔断 · 调度</text>
+  <!-- Row 5: Integrations -->
+  <rect class="zone-outer" x="16" y="408" width="688" height="80" rx="16" />
+  <text class="t-group" x="30" y="424" text-anchor="start" dominant-baseline="central">Integrations（外部服务、MCP 协议与消息通道）</text>
 
-  <text class="t-l4-dark" x="598" y="40" text-anchor="middle" dominant-baseline="central">Multi-Surface UI</text>
-  <text class="t-l4" x="598" y="57" text-anchor="middle" dominant-baseline="central">TUI · GUI · Web</text>
+  <rect class="node-store" x="28" y="436" width="210" height="42" rx="14" />
+  <text class="t-card" x="133" y="450" text-anchor="middle" dominant-baseline="central">MCP Servers / Apps</text>
+  <text class="t-sub" x="133" y="466" text-anchor="middle" dominant-baseline="central">stdio · HTTP · 交互式 UI</text>
 
-  <text class="t-l2" x="340" y="112" text-anchor="middle" dominant-baseline="central">control / tool gate</text>
+  <rect class="node-store" x="255" y="436" width="210" height="42" rx="14" />
+  <text class="t-card" x="360" y="450" text-anchor="middle" dominant-baseline="central">Bot &amp; Dashboard</text>
+  <text class="t-sub" x="360" y="466" text-anchor="middle" dominant-baseline="central">IM 告警审批 / 报告看板</text>
 
-  <text class="t-l4-dark" x="114" y="166" text-anchor="middle" dominant-baseline="central">Harness 1 · Code &amp; Build</text>
-  <text class="t-l4-dark" x="114" y="205" text-anchor="middle" dominant-baseline="central">Model（规划与编码）</text>
-  <text class="t-l4" x="114" y="257" text-anchor="middle" dominant-baseline="central">Repo / LSP / Sandbox MCP</text>
+  <rect class="node-store" x="482" y="436" width="210" height="42" rx="14" />
+  <text class="t-card" x="587" y="450" text-anchor="middle" dominant-baseline="central">External Hooks &amp; APIs</text>
+  <text class="t-sub" x="587" y="466" text-anchor="middle" dominant-baseline="central">Webhook / 外部系统联动</text>
 
-  <text class="t-l4-dark" x="340" y="166" text-anchor="middle" dominant-baseline="central">Harness 2 · Web &amp; OS</text>
-  <text class="t-l4-dark" x="340" y="205" text-anchor="middle" dominant-baseline="central">Model（交互与执行）</text>
-  <text class="t-l4" x="340" y="257" text-anchor="middle" dominant-baseline="central">Browser CDP / CUA MCP</text>
+  <!-- Row 6: State & Memory -->
+  <rect class="zone-outer" x="16" y="498" width="688" height="80" rx="16" />
+  <text class="t-group" x="30" y="514" text-anchor="start" dominant-baseline="central">Memory &amp; State（共享黑板、跨会话记忆与审计持久化）</text>
 
-  <text class="t-l4-dark" x="566" y="166" text-anchor="middle" dominant-baseline="central">Harness N · Cyber &amp; Domain</text>
-  <text class="t-l4-dark" x="566" y="205" text-anchor="middle" dominant-baseline="central">Model（垂直领域自治）</text>
-  <text class="t-l4" x="566" y="257" text-anchor="middle" dominant-baseline="central">RedTeam / 垂直能力 MCP</text>
+  <rect class="node-store" x="28" y="526" width="210" height="42" rx="14" />
+  <text class="t-card" x="133" y="540" text-anchor="middle" dominant-baseline="central">Shared Blackboard</text>
+  <text class="t-sub" x="133" y="556" text-anchor="middle" dominant-baseline="central">共享知识图谱与全局状态</text>
 
-  <text class="t-l4-dark" x="340" y="362" text-anchor="middle" dominant-baseline="central">Unified MCP &amp; Guardrail Bus（插件钩子 · 权限门 · 上下文路由 · 审计）</text>
-  <text class="t-l4" x="32" y="418" text-anchor="start" dominant-baseline="central">Shared State &amp; Memory（共享黑板 / 跨会话记忆 / 工件状态）</text>
-  <text class="t-l4-dark" x="123" y="444" text-anchor="middle" dominant-baseline="central">结构化知识与图谱</text>
-  <text class="t-l4-dark" x="340" y="444" text-anchor="middle" dominant-baseline="central">跨会话记忆与产物</text>
-  <text class="t-l4-dark" x="557" y="444" text-anchor="middle" dominant-baseline="central">执行轨迹与审计链</text>
+  <rect class="node-store" x="255" y="526" width="210" height="42" rx="14" />
+  <text class="t-card" x="360" y="540" text-anchor="middle" dominant-baseline="central">Cross-Session Memory</text>
+  <text class="t-sub" x="360" y="556" text-anchor="middle" dominant-baseline="central">FTS + 向量混合检索记忆</text>
+
+  <rect class="node-store" x="482" y="526" width="210" height="42" rx="14" />
+  <text class="t-card" x="587" y="540" text-anchor="middle" dominant-baseline="central">Audit &amp; Artifacts</text>
+  <text class="t-sub" x="587" y="556" text-anchor="middle" dominant-baseline="central">哈希审计链与工件产物库</text>
 </svg>
