@@ -100,7 +100,7 @@ curl -fsSL https://raw.githubusercontent.com/P0lar1ght/dock/main/install.sh | sh
 | 项目 / Project | 说明 / Description |
 |---|---|
 | **[Dock](https://github.com/P0lar1ght/dock)** | 通用本地 Agentic Platform：Rust + Cordis 插件树内核，同一套运行时驱动 TUI / Tauri 桌面端 / 浏览器伴侣 SDK，内置 MCP Apps、CDP 浏览器、CUA 与记忆 |
-| **[Argus](https://github.com/TokEat/argus)** | 分布式攻击面管理与漏洞巡航平台（[官网](https://github.com/P0lar1ght/argus-home) · gRPC Agents + Nuclei v3 / GoPoc + AI Copilot） |
+| **[Argus](https://github.com/TokEat/argus)** | 分布式攻击面管理与漏洞巡航平台（gRPC Agents + Nuclei v3 / GoPoc + AI Copilot） |
 
 ### 红队 / Red Team Tools
 
