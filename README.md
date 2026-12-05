@@ -74,17 +74,17 @@ In my spare time I'm building **Dock Harness** — learning by building to inter
 <p>
   <a href="https://github.com/P0lar1ght/dock"><img src="https://img.shields.io/github/stars/P0lar1ght/dock?style=flat-square&logo=github&label=Stars&color=0e7490" alt="Dock Stars" /></a>
   <img src="https://img.shields.io/badge/Rust-1.94+-dea584?style=flat-square&logo=rust&logoColor=white" alt="Rust 1.94+" />
-  <img src="https://img.shields.io/badge/Runtime-Cordis_Plugin_Tree-132238?style=flat-square" alt="Cordis Runtime" />
+  <img src="https://img.shields.io/badge/Runtime-cordis--rust_(Plugin_Tree)-132238?style=flat-square" alt="cordis-rust Runtime" />
   <img src="https://img.shields.io/badge/Protocol-dock.1_(Loopback)-0e7490?style=flat-square" alt="dock.1 Protocol" />
   <img src="https://img.shields.io/badge/License-Apache_2.0-f59e0b?style=flat-square" alt="Apache 2.0" />
 </p>
 
 > **上述架构的本地运行时实现 —— 面向通用场景（Everything）的 Dock Harness。**  
-> 基于 Rust 与 [Cordis](https://github.com/cordiverse/cordis) 插件树构建：通过**声明式配置（预设 YAML / 规约 / 技能 / 工作流）与可插拔插件**即可轻松装配出任意领域的专用 Agent；同时将控制面约束（Waterfall 钩子 / 权限门）、多端 Surfaces（TUI / Tauri GUI / Web SDK）、MCP 工具总线、系统沙箱与跨会话记忆收拢进同一套本地运行时，为各领域能力提供灵活可控的执行底座。
+> 基于参考 [Cordis](https://github.com/cordiverse/cordis) 理念实现的 **Rust 插件树内核（`cordis-rust`）** 构建：通过**声明式配置（预设 YAML / 规约 / 技能 / 工作流）与可插拔插件**即可按需装配不同领域的专用 Agent；同时将控制面约束（Waterfall 钩子 / 权限门）、多端 Surfaces（TUI / Tauri GUI / Web SDK）、MCP 工具总线、系统沙箱与跨会话记忆收拢进同一套本地运行时，为各类垂直能力提供灵活可控的执行底座。
 
 | 核心支柱 / Pillar | 架构能力 / Capabilities |
 |---|---|
-| **Cordis 插件树** | 插件包裹在模型外层，经 `tools/pre-execute`、`agent/turn-end`、`agent/step-start` 等 waterfall 钩子将规则变成**确定性约束**；支持热重载与跨端视图 |
+| **`cordis-rust` 插件树** | 参考 Cordis 思想自研的 Rust 插件树，将插件包裹在模型外层，经 `tools/pre-execute`、`agent/turn-end`、`agent/step-start` 等 waterfall 钩子把规则变成**确定性约束**；支持热重载与跨端视图 |
 | **三端同源（`dock.1`）** | 终端 `dock`（TUI）、桌面端无头 `dock serve`、宿主页回环 Gateway 共享统一会话历史、权限门与逐轮改动 Diff |
 | **全栈工具与 MCP** | 接 stdio / Streamable HTTP / **MCP Apps**；内置 22 工具 CDP 浏览器、Excalidraw 协同白板、本机桌面驾驶（CUA）、LSP 诊断与出口审计沙箱 |
 | **编排与跨会话记忆** | 子代理并行分工与旁支插话（`/btw`）、带预算的目标模式、Rhai 多阶段工作流、触发器调度与 FTS + 向量混合检索记忆 |
@@ -107,7 +107,7 @@ curl -fsSL https://raw.githubusercontent.com/P0lar1ght/dock/main/install.sh | sh
 
 | 项目 / Project | 说明 / Description |
 |---|---|
-| **[Dock](https://github.com/P0lar1ght/dock)** | 通用场景（Everything）的 **Dock Harness 与本地运行时底座**：基于 Rust + Cordis 插件树与声明式配置体系，可轻松装配出任意领域的专用 Agent；统一提供控制流约束、沙箱隔离、多端同源接入（TUI / GUI / Web）及可插拔 MCP / 浏览器 / CUA / 记忆能力 |
+| **[Dock](https://github.com/P0lar1ght/dock)** | 通用场景（Everything）的 **Dock Harness 与本地运行时底座**：基于参考 Cordis 实现的 `cordis-rust` 插件树内核与声明式配置体系，可按需装配任意领域的专用 Agent；统一提供控制流约束、沙箱隔离、多端同源接入（TUI / GUI / Web）及可插拔 MCP / 浏览器 / CUA / 记忆能力 |
 | **[Argus](https://github.com/TokEat/argus)** | 分布式攻击面管理与漏洞巡航平台（gRPC Agents + Nuclei v3 / GoPoc + AI Copilot） |
 
 ### 红队 / Red Team Tools
