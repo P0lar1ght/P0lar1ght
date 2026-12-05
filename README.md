@@ -63,9 +63,9 @@ In my spare time I'm building **Dock Harness** — learning by building to inter
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/P0lar1ght/P0lar1ght/main/assets/agentic-architecture-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/P0lar1ght/P0lar1ght/main/assets/agentic-architecture-light.svg" />
-    <img src="https://raw.githubusercontent.com/P0lar1ght/P0lar1ght/main/assets/agentic-architecture-dark.svg" width="760" alt="Agentic Platform 通用控制流与多领域协同架构" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/P0lar1ght/P0lar1ght/main/assets/agentic-architecture-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/P0lar1ght/P0lar1ght/main/assets/agentic-architecture-light.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/P0lar1ght/P0lar1ght/main/assets/agentic-architecture-dark.svg?v=2" width="760" alt="Agentic Platform 通用控制流与多领域协同架构" />
   </picture>
 </p>
 
